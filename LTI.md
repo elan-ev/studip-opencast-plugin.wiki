@@ -23,7 +23,7 @@ Und im Gesamtpaket als POST-Body dann zu:
 ```
 
 ## ACL anlegen
-Pfad in der API: _'acl-manager/acl' (POST)_
+Pfad in der API: _'acl-manager/acl' (POST:name;acl)_
 
 Benötigt Name und XML-ACL (siehe oben). Nimmt man das obige Beispiel, und wählt als Namen 'test_001_series_acl', ergibt das folgende Antwort vom Opencast-Server:
 ```json
@@ -54,3 +54,10 @@ Status: 200 (OK)
   }
 }
 ```
+
+## ACL an eine Serie/Episode hängen
+### Direkt ändern:
+Pfad in der API: _'acl-manager/apply/episode/{episodeId}' (POST:aclId;override=true)_ oder _'acl-manager/apply/series/{seriesId}' (POST:aclId;override=true)_
+
+### Zeitverzögert ändern:
+Pfad in der API: _'acl-manager/episode/{episodeId}' (POST:managedAclId;applicationDate)_ oder _'acl-manager/series/{seriesId}' (POST:managedAclId;applicationDate)_
