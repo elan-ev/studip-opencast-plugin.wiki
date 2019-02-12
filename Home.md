@@ -1,3 +1,3 @@
-Welcome to the studip-opencast-plugin wiki[!
+Welcome to the studip-opencast-plugin wiki!
 
-[LTI]
+[[LTI]]
