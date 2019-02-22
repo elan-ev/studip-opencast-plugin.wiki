@@ -61,3 +61,162 @@ Pfad in der API: _'acl-manager/apply/episode/{episodeId}' (POST:aclId;override=t
 
 ### Zeitverzögert ändern:
 Pfad in der API: _'acl-manager/episode/{episodeId}' (POST:managedAclId;applicationDate)_ oder _'acl-manager/series/{seriesId}' (POST:managedAclId;applicationDate)_
+
+# Generierung des LTI-Mappings und der daraus folgenden ACL's
+## Mapping:
+```php
+Array
+(
+    [s] => Array
+        (
+            [eb22b326-de01-4301-a511-8ea751fb31f1] => Array
+                (
+                    [5ccff3d00a4d6e372d3f2d2f37813f8c] => visible
+                )
+
+            [b36f979e-39f0-44d0-b4f8-c85c03431143] => Array
+                (
+                    [a07535cf2f8a72df33c12ddfa4b53dde] => visible
+                )
+
+        )
+
+    [e] => Array
+        (
+        )
+
+```
+## ACL's aus dem Mapping:
+```php
+Array
+(
+    [s] => Array
+        (
+            [eb22b326-de01-4301-a511-8ea751fb31f1] => Array
+                (
+                    [courses] => Array
+                        (
+                            [0] => 5ccff3d00a4d6e372d3f2d2f37813f8c
+                        )
+
+                    [acl] => AccessControlList Object
+                        (
+                            [entities:AccessControlList:private] => Array
+                                (
+                                    [0] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => ROLE_ADMIN
+                                            [action:AccessControlEntity:private] => read
+                                            [allow:AccessControlEntity:private] => 1
+                                        )
+
+                                    [1] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => ROLE_ADMIN
+                                            [action:AccessControlEntity:private] => write
+                                            [allow:AccessControlEntity:private] => 1
+                                        )
+
+                                    [2] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => 5ccff3d00a4d6e372d3f2d2f37813f8c_Instructor
+                                            [action:AccessControlEntity:private] => read
+                                            [allow:AccessControlEntity:private] => 1
+                                        )
+
+                                    [3] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => 5ccff3d00a4d6e372d3f2d2f37813f8c_Instructor
+                                            [action:AccessControlEntity:private] => write
+                                            [allow:AccessControlEntity:private] => 1
+                                        )
+
+                                    [4] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => 5ccff3d00a4d6e372d3f2d2f37813f8c_Learner
+                                            [action:AccessControlEntity:private] => write
+                                            [allow:AccessControlEntity:private] => 
+                                        )
+
+                                    [5] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => 5ccff3d00a4d6e372d3f2d2f37813f8c_Learner
+                                            [action:AccessControlEntity:private] => read
+                                            [allow:AccessControlEntity:private] => 1
+                                        )
+
+                                )
+
+                            [name:AccessControlList:private] => combined_5c700f76e6a36_mixed
+                        )
+
+                )
+
+            [b36f979e-39f0-44d0-b4f8-c85c03431143] => Array
+                (
+                    [courses] => Array
+                        (
+                            [0] => a07535cf2f8a72df33c12ddfa4b53dde
+                        )
+
+                    [acl] => AccessControlList Object
+                        (
+                            [entities:AccessControlList:private] => Array
+                                (
+                                    [0] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => ROLE_ADMIN
+                                            [action:AccessControlEntity:private] => read
+                                            [allow:AccessControlEntity:private] => 1
+                                        )
+
+                                    [1] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => ROLE_ADMIN
+                                            [action:AccessControlEntity:private] => write
+                                            [allow:AccessControlEntity:private] => 1
+                                        )
+
+                                    [2] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => a07535cf2f8a72df33c12ddfa4b53dde_Instructor
+                                            [action:AccessControlEntity:private] => read
+                                            [allow:AccessControlEntity:private] => 1
+                                        )
+
+                                    [3] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => a07535cf2f8a72df33c12ddfa4b53dde_Instructor
+                                            [action:AccessControlEntity:private] => write
+                                            [allow:AccessControlEntity:private] => 1
+                                        )
+
+                                    [4] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => a07535cf2f8a72df33c12ddfa4b53dde_Learner
+                                            [action:AccessControlEntity:private] => write
+                                            [allow:AccessControlEntity:private] => 
+                                        )
+
+                                    [5] => AccessControlEntity Object
+                                        (
+                                            [role:AccessControlEntity:private] => a07535cf2f8a72df33c12ddfa4b53dde_Learner
+                                            [action:AccessControlEntity:private] => read
+                                            [allow:AccessControlEntity:private] => 1
+                                        )
+
+                                )
+
+                            [name:AccessControlList:private] => combined_5c700f76e83b0_mixed
+                        )
+
+                )
+
+        )
+
+    [e] => Array
+        (
+        )
+
+)
+```
