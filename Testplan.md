@@ -9,7 +9,7 @@
 
 ## Cronjobs
 
-Es gibt drei Cronjobs
+Es gibt drei Cronjobs:
 * Opencast - "Scheduled-Events-Refresh"
   * Diese Cronjob sorgt dafür, dass Änderungen an Termine / Zeiten auch nach Opencast übertragen werden.
 * Opencast - "Serien-Refresh"
