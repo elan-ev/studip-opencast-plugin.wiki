@@ -1,4 +1,4 @@
-Welcome to the studip-opencast-plugin wiki!
+Opencast Stud.IP Plugin
 
-[[LTI]]
-[[Testplan]]
+* [[LTI]]
+* [[Testplan]]
