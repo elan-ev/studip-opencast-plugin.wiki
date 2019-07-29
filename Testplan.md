@@ -21,7 +21,6 @@ Es gibt drei Cronjobs:
 * Sind die Cronjobs korrekt eingetragen?
 * Arbeiten die Cronjobs korrekt?
 
-
 ## Aufzeichnungen planen
 
 * Kann für einen Termin eine Aufzeichnung geplant werden?
