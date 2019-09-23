@@ -36,3 +36,7 @@ Bei folgender Zeile die Auskommentierung entfernen:
 
 Dokumentation auf opencast.org  
 [1]https://docs.opencast.org/develop/admin/modules/ltimodule/#configure-lti
+
+# Stud.IP
+
+Nachdem Sie das Plugin installiert und aktiviert haben, finden Sie unter _Admin > System > Opencast Einstellungen_ die Konfigurationsoberfläche. Tragen Sie dort die URL des Opencast-Servers, die Daten des erstellten Nutzers und die LTI-Daten ein. Nach erfolgreicher Übernahme der Daten können Sie das Plugin nun vollumfänglich in ihrem System nutzen.
