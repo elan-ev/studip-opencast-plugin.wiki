@@ -11,7 +11,7 @@ Als erstes muss Opencast für die Verwendung von LTI konfiguriert werden. Das Pl
 **Datei bearbeiten:**  
 ```/opencastfolder/etc/security/mh_default.xml```
 
-Bei folgende Zeile die Auskommentierung entfernen:  
+Bei folgender Zeile die Auskommentierung entfernen:  
 ```<ref bean="oauthProtectedResourceFilter" />```
 
 
@@ -19,16 +19,20 @@ Bei folgende Zeile die Auskommentierung entfernen:
 ```/opencastfolder/etc/org.opencastproject.kernel.security.OAuthConsumerDetailsService.cfg```
 
 Setzen Sie sichere Keys und Passwörter an folgender Stelle, diese müssen danach in Stud.IP bei den Plugineinstellungen eingetragen werden:
-  ```
-  oauth.consumer.name.1=CONSUMERNAME
-  oauth.consumer.key.1=YOURKEY
-  oauth.consumer.secret.1=YOURSECRET
-  ```
+```
+oauth.consumer.name.1=CONSUMERNAME
+oauth.consumer.key.1=YOURKEY
+oauth.consumer.secret.1=YOURSECRET
+```
 
-- edit ```/opencastfolder/etc/custom.properties```
-  enable:
-  ```org.opencastproject.security.custom.roles.pattern=^[0-9a-f-]+_(Learner|Instructor)$```
+**Datei bearbeiten:**  
+```/opencastfolder/etc/custom.properties```
+
+Bei folgender Zeile die Auskommentierung entfernen:  
+```org.opencastproject.security.custom.roles.pattern=^[0-9a-f-]+_(Learner|Instructor)$```
 
 
-Dokumentation at opencast.org
+***
+
+Dokumentation auf opencast.org  
 [1]https://docs.opencast.org/develop/admin/modules/ltimodule/#configure-lti
