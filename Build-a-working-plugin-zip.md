@@ -1,4 +1,4 @@
-To create an installable version of the Stud,IP-Opencast-plugin, follow these steps:
+The usual way to get a working version of this plugin, is to headover to the [Stud.IP marketplace](https://develop.studip.de/studip/plugins.php/pluginmarket/presenting/details/dfd73b3d67c627be493536c1ae0e27c9). If you need your own installable version of the Stud.IP-Opencast-plugin, follow these steps:
 
 1. Check out the plugin to your local machine:  
 `git clone https://github.com/elan-ev/studip-opencast-plugin.git`
