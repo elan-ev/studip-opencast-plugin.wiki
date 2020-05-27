@@ -1,5 +1,7 @@
 # Opencast Stud.IP Plugin
 
+* [[Build a working plugin zip]]
+
 ## Anwendungsdokumentation
 
 * [[Konfiguration]]
