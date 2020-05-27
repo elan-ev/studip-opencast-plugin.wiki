@@ -3,7 +3,7 @@ The usual way to get a working version of this plugin, is to headover to the [St
 1. Check out the plugin to your local machine:  
 `git clone https://github.com/elan-ev/studip-opencast-plugin.git`
 
-2. Make sure you the latest npm and a the php version, your Stud.IP runs on, then change to the folder `studip-opencast-plugin` and run:  
+2. Make sure you have the latest [npm](https://docs.npmjs.com/try-the-latest-stable-version-of-npm) installed then change to the folder `studip-opencast-plugin` and run:  
 `npm run zip`
 
 3. The production ready zip while will be located in the same folder and look something like  
