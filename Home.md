@@ -9,3 +9,4 @@
 ## Entwicklerdokumentation
 * [[LTI]]
 * [[Testplan]]
+* [[Translations]]
