@@ -9,13 +9,11 @@
 
 ## Cronjobs
 
-Es gibt drei Cronjobs:
+Es gibt zwei Cronjobs:
 * Opencast - "Scheduled-Events-Refresh"
   * Diese Cronjob sorgt dafür, dass Änderungen an Termine / Zeiten auch nach Opencast übertragen werden.
 * Opencast - "Serien-Refresh"
   * Dieser Cronjob aktualisiert die Liste der Aufzeichnungen in den einzelnen Kursen.
-* Opencast - "Reupload"
-  * Dieser Cronjob kümmert sich darum, dass fehlgeschlagene Medienuploads - falls möglich - fortgesetzt werden.
 
 
 * Sind die Cronjobs korrekt eingetragen?
