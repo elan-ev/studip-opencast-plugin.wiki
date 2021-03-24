@@ -9,7 +9,7 @@ Als erstes muss Opencast für die Verwendung von LTI konfiguriert werden. Das Pl
 ## LTI in Opencast konfigurieren
 
 **Datei bearbeiten:**  
-```/opencastfolder/etc/security/mh_default.xml```
+```/opencastfolder/etc/security/mh_default_org.xml```
 
 Bei folgender Zeile die Auskommentierung entfernen:  
 ```<ref bean="oauthProtectedResourceFilter" />```
