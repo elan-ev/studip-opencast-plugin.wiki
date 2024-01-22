@@ -26,8 +26,8 @@ ___
     * aufgezeichnete Sitzungen landen automatisch in Liste
         * keine Liste da: Liste mit Namen *Veranstaltungsaufzeichnungen* wird angelegt
         * leere Liste vorhanden: dort hinein
-        * mehrere Listen vorhanden? (unklar)
-        * Liste vorhanden die aus anderer VA kopiert wurde? (unklar)
+        * mehrere Listen vorhanden? (Aktuell gibt es immer eine 'Hauptliste')
+        * Liste vorhanden die aus anderer VA kopiert wurde? (Das wäre dann vermutlich die Hauptliste, sollte die genutzt werden?)
 
 
 ## 02_Inhalte_aus_Veranstaltungen_mitnehmen  
