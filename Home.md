@@ -5,7 +5,7 @@
 ## Anwendungsdokumentation
 
 * [[Konfiguration]]
-* [[Anforderungsdokument-UOS)]]
+* [[Anforderungsdokument-UOS]]
 
 ## Entwicklerdokumentation
 * [[LTI]]
