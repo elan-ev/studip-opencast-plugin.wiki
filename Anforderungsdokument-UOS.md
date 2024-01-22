@@ -12,7 +12,7 @@
     *(Szenario: ich beginne das Semester wie immer mit der Planung der Veranstaltungsaufzeichnung und alles andere insteressiert mich nicht)*
     
     1. OC Reiter aktivieren
-    2. ich werde aufgefordert meine erste Playliste zu benennen oder direkt eine bestehende Playliste zu kopieren
+    2. ich werde aufgefordert meine erste Playliste zu benennen oder direkt eine bestehende Playliste zu kopieren und lege mir eine Playliste an
     3. für gewünschte Termine aktiviere ich die Aufzeichnung
 
 ___
