@@ -38,7 +38,7 @@ ___
 *(Szenario: ich hab im vorletzten Semester aufgezeichnet und will die Aufzeichnungen in der aktuellen Veranstaltung verwenden)*
     * OC Reiter aktivieren
     * Bei der initalen Aufforderung(???) wähle ich 'aus Veranstaltung kopieren'
-    * ich erhalten einen Suchdialog in welchem ich nach Veranstaltungstitel suchen kann
+    * ich erhalte einen Suchdialog in welchem ich nach Veranstaltungstitel suchen kann
         * Hinweis: aktuell ist es besonders wichtig 
 
 ## 03_Neue_Inhalte_anlegen
@@ -53,12 +53,13 @@ ___
 
 
 ## 04_Playlisten_in_Veranstaltung_verwalten
+*(Szenario: Lehrende einer Veranstaltung müssen die Möglichkeit haben die Playlisten der Veranstaltung zu verwalten)*
 1. Umbenennen
     * jede Playliste kann beliebig umbenannt werden
 2. sortieren
-    * die Reihenfolge der Playlists kann geändert werden (fehlt noch das Konzept)
+    * die Reihenfolge der Playlists kann geändert werden (TODO fehlt noch das Konzept)
 3. löschen
-    * jede Playliste kann beliebig umbenannt werden
+    * jede Playliste kann beliebig gelöscht werden
 4. Sichtbar/unsichtbar schalten
     * jede Playliste kann vor Studierenden verborgen werden
 5. Studierendenupload ermöglichen
