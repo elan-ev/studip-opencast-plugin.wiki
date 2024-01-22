@@ -8,7 +8,7 @@
 
 
 ## 01_Vorlesungsaufzeichnung
-1. neue Aufzeichnung planen
+1. neue Aufzeichnung planen  
     *(Szenario: ich beginne das Semester wie immer mit der Planung der Veranstaltungsaufzeichnung und alles andere insteressiert mich nicht)*
     
     1. OC Reiter aktivieren
@@ -16,12 +16,12 @@
     3. für gewünschte Termine aktiviere ich die Aufzeichnung
 
 ___
-2. bereits geplante Aufzeichnungen migrieren 
+2. bereits geplante Aufzeichnungen migrieren  
 *(Szenario: ich hab schon vor dem Update Aufzeichnungen geplant  und schaue vor Semesterstart gar nicht mehr ins Plugin)*
     1. Planung migrieren?
 ___
 
-3. Aufzeichnung ist erfolgt
+3. Aufzeichnung ist erfolgt  
 *(Szenario: ich gehe davon aus, dass irgendwas aufgezeichnet wurde, sehe aber im System nicht sofort die Aufzeichnung und frage mich was los ist)*
     * aufgezeichnete Sitzungen landen automatisch in Liste
         * keine Liste da: Liste mit Namen *Veranstaltungsaufzeichnungen* wird angelegt
@@ -34,7 +34,7 @@ ___
 #797 playlist aus VA oder Arbeitsplatz in meine VA holen (Suche)  
 #794 (pl verlinkung inkonsistent): kann zu?  
 #893 playlist copy (anstelle verknüpfung) closes #886  
-1. Playliste (bisher Serie) kopieren
+1. Playliste (bisher Serie) kopieren  
 *(Szenario: ich hab im vorletzten Semester aufgezeichnet und will die Aufzeichnungen in der aktuellen Veranstaltung verwenden)*
     * OC Reiter aktivieren
     * Bei der initalen Aufforderung(???) wähle ich 'aus Veranstaltung kopieren'
@@ -42,7 +42,7 @@ ___
         * Hinweis: aktuell ist es besonders wichtig 
 
 ## 03_Neue_Inhalte_anlegen
-1. in neuen Veranstaltungen
+1. in neuen Veranstaltungen  
     * OC Reiter aktivieren
     * Bei der initalen Aufforderung(?) ggf. erstmal Testliste anlegen
     * in meiner ersten Playliste Video hochladen
@@ -52,7 +52,7 @@ ___
     * vorhandene CoursewareVideos wurden in Playliste mit Tietel Courseware Videos(???) migriert
 
 
-## 04_Playlisten_in_Veranstaltung_verwalten
+## 04_Playlisten_in_Veranstaltung_verwalten  
 *(Szenario: Lehrende einer Veranstaltung müssen die Möglichkeit haben die Playlisten der Veranstaltung zu verwalten)*
 1. Umbenennen
     * jede Playliste kann beliebig umbenannt werden
@@ -65,7 +65,7 @@ ___
 5. Studierendenupload ermöglichen
     * jede Playliste kann für den Upload von Studierenden freigegeben werden
     
-## 05_Videoaktionen_direkt_am_Video
+## 05_Videoaktionen_direkt_am_Video  
  (im Kontekt der Playlist einer Veranstaltung)
 1. schneiden
 2. herunterladen
