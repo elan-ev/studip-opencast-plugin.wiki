@@ -31,9 +31,9 @@ ___
 
 
 ## 02_Inhalte_aus_Veranstaltungen_mitnehmen  
-#797 playlist aus VA oder Arbeitsplatz in meine VA holen (Suche)  
-#794 (pl verlinkung inkonsistent): kann zu?  
-#893 playlist copy (anstelle verknüpfung) closes #886  
+[#797](https://github.com/elan-ev/studip-opencast-plugin/issues/797) playlist aus VA oder Arbeitsplatz in meine VA holen (Suche)  
+[#794](https://github.com/elan-ev/studip-opencast-plugin/issues/794) (pl verlinkung inkonsistent): kann zu?  
+[#893](https://github.com/elan-ev/studip-opencast-plugin/issues/893) playlist copy (anstelle verknüpfung) closes #886  
 1. Playliste (bisher Serie) kopieren  
 *(Szenario: ich hab im vorletzten Semester aufgezeichnet und will die Aufzeichnungen in der aktuellen Veranstaltung verwenden)*
     * OC Reiter aktivieren
@@ -70,4 +70,4 @@ ___
 1. schneiden
 2. herunterladen
 3. veröffentlichen (TODO ist das in der neuen Version in gleicher Form möglich wie bisher und falls nicht, wie wird das migriert)
-4. Untertitel hinzufügen (#355) (TODO klären wie stark wird das schon genutzt?)
+4. Untertitel hinzufügen [#355](https://github.com/elan-ev/studip-opencast-plugin/issues/355) (TODO klären wie stark wird das schon genutzt?)
