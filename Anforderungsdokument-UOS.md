@@ -5,7 +5,7 @@
 [03 Neue Inhalte anlegen](#03_Neue_Inhalte_anlegen)  
 [04 Playlisten in Veranstaltung verwalten](#04_Playlisten_in_Veranstaltung_verwalten)  
 [05 Videoaktionen direkt am Video (im Kontekt der Playlist einer Veranstaltung)](#05_Videoaktionen_direkt_am_Video)  
-
+[06 Courseware Anbindung mit Opencast Block] (#06_Courseware_Anbindung)
 
 ## 01_Vorlesungsaufzeichnung
 1. neue Aufzeichnung planen  
@@ -38,14 +38,13 @@ ___
 *(Szenario: ich hab im vorletzten Semester aufgezeichnet und will die Aufzeichnungen in der aktuellen Veranstaltung verwenden)*
     * OC Reiter aktivieren
     * Bei der initalen Aufforderung(???) wähle ich 'aus Veranstaltung kopieren'
-    * ich erhalte einen Suchdialog in welchem ich nach Veranstaltungstitel suchen kann
-        * Hinweis: aktuell ist es besonders wichtig 
+    * ich erhalte einen Suchdialog in welchem ich nach Veranstaltungstitel suchen kann 
 
 ## 03_Neue_Inhalte_anlegen
 1. in neuen Veranstaltungen  
     * OC Reiter aktivieren
     * Bei der initalen Aufforderung(?) ggf. erstmal Testliste anlegen
-    * in Playliste Video hochladen
+    * von PC in Playliste Video hochladen
     * in Playliste mit OC Studio aufzeichnen
 2. in bestehenden Veranstaltungen (z.B. Semesterübergreifend)
     * schon vorhandene Serie wurde in Playliste mit Titel (???) migriert
@@ -71,3 +70,13 @@ ___
 2. herunterladen
 3. veröffentlichen (TODO ist das in der neuen Version in gleicher Form möglich wie bisher und falls nicht, wie wird das migriert)
 4. Untertitel hinzufügen [#355](https://github.com/elan-ev/studip-opencast-plugin/issues/355) (TODO klären wie stark wird das schon genutzt?)
+
+## 06_Courseware_Anbindung  
+1. Opencast Video in Courseware einbinden
+    * aus Playliste der Veranstaltung
+    * (aus meinem Arbeitsplatz -> für uns derzeit keine Priorität)
+    * (aus anderen Veranstaltungen -> für uns derzeit keine Priorität)
+2. Courseware kopieren  
+*(Szenario: ich hab im vorletzten Semester eine Courseware erstellt und will diese in der aktuellen Veranstaltung verwenden)*
+    * CW Reiter aktivieren  
+    * Courseware Inhalt aus früherer Veranstaltung kopieren 
