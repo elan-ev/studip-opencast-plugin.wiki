@@ -5,7 +5,7 @@
 [03 Neue Inhalte anlegen](#03_Neue_Inhalte_anlegen)  
 [04 Playlisten in Veranstaltung verwalten](#04_Playlisten_in_Veranstaltung_verwalten)  
 [05 Videoaktionen direkt am Video (im Kontekt der Playlist einer Veranstaltung)](#05_Videoaktionen_direkt_am_Video)  
-[06 Courseware Anbindung mit Opencast Block] (#06_Courseware_Anbindung)
+[06 Courseware Anbindung mit Opencast Block](#06_Courseware_Anbindung)
 
 ## 01_Vorlesungsaufzeichnung
 1. neue Aufzeichnung planen  
