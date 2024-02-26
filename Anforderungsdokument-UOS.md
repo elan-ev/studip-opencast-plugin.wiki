@@ -43,12 +43,12 @@ ___
 ## 03_Neue_Inhalte_anlegen
 1. in neuen Veranstaltungen  
     * OC Reiter aktivieren
-    * Bei der initalen Aufforderung(?) ggf. erstmal Testliste anlegen
-    * von PC in Playliste Video hochladen
-    * in Playliste mit OC Studio aufzeichnen
+    a (erste Playliste) Bei der initalen Aufforderung(?) ggf. erstmal Liste anlegen
+    b von PC in Playliste Video hochladen
+    c in Playliste mit OC Studio aufzeichnen
 2. in bestehenden Veranstaltungen (z.B. Semesterübergreifend)
-    * schon vorhandene Serie wurde in Playliste mit Titel (???) migriert
-    * vorhandene CoursewareVideos wurden in Playliste mit Titel 'Courseware Videos'(???) migriert
+    a schon vorhandene Serie wurde in Playliste mit Titel (???) migriert
+    b vorhandene CoursewareVideos wurden in Playliste mit Titel 'Courseware Videos'(???) migriert
 
 
 ## 04_Playlisten_in_Veranstaltung_verwalten  
