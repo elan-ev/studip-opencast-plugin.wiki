@@ -11,9 +11,9 @@ Wie diese Rollen oder Datenfelder in Opencast oder im Code bezeichnet, werden so
 D.h. alle DozentInnen einer Veranstaltung haben identische Rechte in dieser Veranstaltung. Dies ist im Alltag auch sinnvoll, da eine gemeinsame Verantwortung für die Inhalte der Veranstaltung gegeben ist. Tutorenrechte werden explizit verwaltet. Vertretungen sollen (im Sinne des Vertretungs-Konzeptes) üblicherweise dieselben Rechte haben wie Lehrende.  
 Um Besitzrechte an Videos trotzdem zu berücksichtigen, wurde bei der Verwaltungen der Veranstaltungsinhalte der Fokus auf das Verwalten von Playlisten gelegt. Auf diese Weise können Videos z.B. auch von Nicht-BesitzerInnen aus der Veranstaltung 'entfernt' werden, ohne dass diese gelöscht werden (was sinnvollerweise nur der/die Besitzer/in können sollte).  
 Allgemein sollten Änderungen, die sich ausschließlich auf die Darstellung/Einbettung/Sichtbarkeit innerhalb der jeweiligen Vernstaltung beziehen allen DozentInnen gleichermaßen erlaubt sein.  
-Möglichkeiten für die Umsetzung wären:  
-a) Der Besitz an Playlisten schließt automatisch alle Lehrenden einer VA ein (explizit mehrere Besitzer, diese werden automatisch vom System verwaltet) ODER  
-b) Dozenten einer VA in der eine Playlist liegt haben automatusch dieselben Rechte wie der Besitzer, ohne aber selbst Besitzer zu sein (implizite Berechtigung, automatische dynamische Verwaltung durch das System)  
+Möglichkeiten für die Umsetzung wären:    
+* a) Der Besitz an Playlisten schließt automatisch alle Lehrenden einer VA ein (explizit mehrere Besitzer, diese werden automatisch vom System verwaltet) ODER  
+* b) Dozenten einer VA in der eine Playlist liegt haben automatusch dieselben Rechte wie der Besitzer, ohne aber selbst Besitzer zu sein (implizite Berechtigung, automatische dynamische Verwaltung durch das System)  
      
 
 # Explizite Rollen
