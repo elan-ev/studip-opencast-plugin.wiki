@@ -2,10 +2,12 @@
 
 * [[Build a working plugin zip]]
 
-## Anwendungsdokumentation
-
-* [[Konfiguration]]
+## Standortanforderungen und Konzepte
 * [[Anforderungsdokument-UOS]]
+* [[Rollen und Berechtigungen]]
+
+## Anwendungsdokumentation
+* [[Konfiguration]]
 
 ## Entwicklerdokumentation
 * [[LTI]]
