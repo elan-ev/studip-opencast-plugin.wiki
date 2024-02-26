@@ -1,3 +1,19 @@
+
+# Berechtigungen in Veranstaltungen:
+### Besitzrechte und explizit vergeben Berechtigungen vs. Veranstaltungsrollen (Dozenten/Tutoren/Studierende):  
+Bisherige Berechtigungskonzepte in Stud.IP basieren im Allgemeinen auf Rollen in Veranstaltungen.
+D.h. alle DozentInnen einer Veranstaltung haben identische Rechte in dieser Veranstaltung. Dies ist im Alltag auch sinnvoll, da eine gemeinsame Verantwortung für die Inhalte der Veranstaltung gegeben ist. Tutorenrechte werden explizit verwaltet (sollte auch hier so gelöst werden). Vertretungen sollen (im Sinne des Vertretungs-Konzeptes) üblicherweise dieselben Rechte haben wie Lehrende.  
+### Identische Rechte an Playlisten aber nicht an Videos:
+Um Besitzrechte an Videos trotzdem zu berücksichtigen, wurde bei der Verwaltungen der Veranstaltungsinhalte der Fokus auf das Verwalten von Playlisten gelegt. Auf diese Weise können Videos z.B. auch von Nicht-BesitzerInnen aus der Veranstaltung 'entfernt' werden, ohne dass diese gelöscht werden (was sinnvollerweise nur der/die Besitzer/in können sollte).  
+Allgemein sollten Änderungen, die sich ausschließlich auf die Darstellung/Einbettung/Sichtbarkeit innerhalb der jeweiligen Vernstaltung beziehen allen DozentInnen gleichermaßen erlaubt sein.  
+Möglichkeiten für die Umsetzung wären:    
+* a) Der Besitz an Playlisten schließt automatisch alle Lehrenden einer VA ein (explizit mehrere Besitzer, diese werden automatisch vom System verwaltet) ODER  
+* b) Dozenten einer VA in der eine Playlist liegt haben automatusch dieselben Rechte wie der Besitzer, ohne aber selbst Besitzer zu sein (implizite Berechtigung, automatische dynamische Verwaltung durch das System)  
+* c) (weitere Ideen?)
+    
+
+ 
+# Rollen
 In der Oberfläche werden verschiedene Rollenbegriffe verwendet.  
 AnwenderInnen müssen verstehen 
 - was sich hinter den jeweiligen Rollen verbirgt
@@ -6,20 +22,9 @@ AnwenderInnen müssen verstehen
 - ob sie nachträglich geändert werden können
 Wie diese Rollen oder Datenfelder in Opencast oder im Code bezeichnet, werden soll nicht Teil dieses Dokuments sein.
 
-# Besitzrechte und explizit vergeben Berechtigungen vs. Veranstaltungsrollen (Dozenten/Tutoren/Studierende)  
-### Bisherige Berechtigungskonzepte in Stud.IP basieren im Allgemeinen auf Rollen in Veranstaltungen
-D.h. alle DozentInnen einer Veranstaltung haben identische Rechte in dieser Veranstaltung. Dies ist im Alltag auch sinnvoll, da eine gemeinsame Verantwortung für die Inhalte der Veranstaltung gegeben ist. Tutorenrechte werden explizit verwaltet (sollte auch hier so gelöst werden). Vertretungen sollen (im Sinne des Vertretungs-Konzeptes) üblicherweise dieselben Rechte haben wie Lehrende.  
-### Identische Rechte an Playlisten aber nicht an Videos
-Um Besitzrechte an Videos trotzdem zu berücksichtigen, wurde bei der Verwaltungen der Veranstaltungsinhalte der Fokus auf das Verwalten von Playlisten gelegt. Auf diese Weise können Videos z.B. auch von Nicht-BesitzerInnen aus der Veranstaltung 'entfernt' werden, ohne dass diese gelöscht werden (was sinnvollerweise nur der/die Besitzer/in können sollte).  
-Allgemein sollten Änderungen, die sich ausschließlich auf die Darstellung/Einbettung/Sichtbarkeit innerhalb der jeweiligen Vernstaltung beziehen allen DozentInnen gleichermaßen erlaubt sein.  
-Möglichkeiten für die Umsetzung wären:    
-* a) Der Besitz an Playlisten schließt automatisch alle Lehrenden einer VA ein (explizit mehrere Besitzer, diese werden automatisch vom System verwaltet) ODER  
-* b) Dozenten einer VA in der eine Playlist liegt haben automatusch dieselben Rechte wie der Besitzer, ohne aber selbst Besitzer zu sein (implizite Berechtigung, automatische dynamische Verwaltung durch das System)  
-     
 
-# Explizite Rollen
-  
-### In der Oberfläche verwendete Rollenbezeichnungen für Videos:
+## Explizite Rollen - Videos  
+In der Oberfläche verwendete Rollenbezeichnungen für Videos:
 ### Autor/in
 - Mehrfach Zurdnung möglich?
     - technisch möglich: ja/nein
@@ -52,11 +57,12 @@ Möglichkeiten für die Umsetzung wären:
    - soll nachträglich geändert werden können: ja/nein?
    - durch wen?
 
-### In der Oberfläche verwendete Rollenbezeichnungen für Playlisten:
+## Explizite Rollen - Playlisten
+In der Oberfläche verwendete Rollenbezeichnungen für Playlisten:
 ### ???
 
 
-# TODO Implizite Rollen und Rechte
+## TODO Implizite Rollen und Rechte
 Fragen: 
 - Gibt es die überhaupt?
 - ergeben sich z.B. aus der Dozentenrolle in einer Veranstaltung irgendwelche Rechte in Bezug auf enthaltene Videos?
