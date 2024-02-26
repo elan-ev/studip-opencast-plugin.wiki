@@ -36,6 +36,9 @@ AnwenderInnen müssen verstehen was sich hinter den jeweiligen Rollen verbirgt, 
    - soll nachträglich geändert werden können: ja/nein?
    - durch wen?
 
+### In der Oberfläche verwendete Rollenbezeichnungen für Playlisten:
+### ???
+
 
 # Implizite Rollen und Rechte
 Fragen: 
