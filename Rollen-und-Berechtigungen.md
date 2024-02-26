@@ -1,4 +1,4 @@
-In der Oberfläche werden verschiedene Rollen adressiert.  
+In der Oberfläche werden verschiedene Rollenbegriffe verwendet.  
 AnwenderInnen müssen verstehen was sich hinter den jeweiligen Rollen verbirgt, wann und wie sie gesetzt werden, welche Implikationden das hat (wer darf was) und ob sie nachträglich geändert werden können. Wie diese Rollen oder Datenfelder in Opencast oder im Doce bezeichnet werden soll nciht tiel dieses Dokumebnt sein.    
 
 # Explizite Rollen
