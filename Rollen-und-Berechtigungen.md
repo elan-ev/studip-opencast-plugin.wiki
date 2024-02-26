@@ -3,7 +3,7 @@ AnwenderInnen müssen verstehen was sich hinter den jeweiligen Rollen verbirgt, 
 
 # Explizite Rollen
   
-## In der Oberfläche verwendete Rollenbezeichnungen:
+### In der Oberfläche verwendete Rollenbezeichnungen für Videos:
 ### Autor/in
 - Mehrfach Zurdnung möglich?
     - technisch möglich: ja/nein
@@ -35,3 +35,9 @@ AnwenderInnen müssen verstehen was sich hinter den jeweiligen Rollen verbirgt, 
 - bearbeiten/ändern?
    - soll nachträglich geändert werden können: ja/nein?
    - durch wen?
+
+
+# Implizite Rollen und Rechte
+Fragen: 
+- Gibt es die überhaupt?
+- ergeben sich z.B. aus der Dozentenrolle in einer Veranstaltungn irgendwelche Rechte in Bezug auf enthaltene Videos und Playlisten?
