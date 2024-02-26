@@ -9,6 +9,7 @@ Wie diese Rollen oder Datenfelder in Opencast oder im Code bezeichnet, werden so
 # Besitzrechte und explizit vergeben Berechtigungen vs. Veranstaltungsrollen (Dozenten/Tutoren/Studierende)  
 ### Bisherige Berechtigungskonzepte in Stud.IP basieren im Allgemeinen auf Rollen in Veranstaltungen
 D.h. alle DozentInnen einer Veranstaltung haben identische Rechte in dieser Veranstaltung. Dies ist im Alltag auch sinnvoll, da eine gemeinsame Verantwortung für die Inhalte der Veranstaltung gegeben ist. Tutorenrechte werden explizit verwaltet. Vertretungen sollen (im Sinne des Vertretungs-Konzeptes) üblicherweise dieselben Rechte haben wie Lehrende.  
+### Identische Rechte an Playlisten aber nicht an Videos
 Um Besitzrechte an Videos trotzdem zu berücksichtigen, wurde bei der Verwaltungen der Veranstaltungsinhalte der Fokus auf das Verwalten von Playlisten gelegt. Auf diese Weise können Videos z.B. auch von Nicht-BesitzerInnen aus der Veranstaltung 'entfernt' werden, ohne dass diese gelöscht werden (was sinnvollerweise nur der/die Besitzer/in können sollte).  
 Allgemein sollten Änderungen, die sich ausschließlich auf die Darstellung/Einbettung/Sichtbarkeit innerhalb der jeweiligen Vernstaltung beziehen allen DozentInnen gleichermaßen erlaubt sein.  
 Möglichkeiten für die Umsetzung wären:    
