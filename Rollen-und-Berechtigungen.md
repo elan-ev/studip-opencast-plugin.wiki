@@ -48,7 +48,17 @@ Wie diese Rollen oder Datenfelder in Opencast oder im Code bezeichnet, werden so
 # Implizite Rollen und Rechte
 Fragen: 
 - Gibt es die überhaupt?
-- ergeben sich z.B. aus der Dozentenrolle in einer Veranstaltungn irgendwelche Rechte in Bezug auf enthaltene Videos und Playlisten?
+- ergeben sich z.B. aus der Dozentenrolle in einer Veranstaltung irgendwelche Rechte in Bezug auf enthaltene Videos und Playlisten?
+
+## Playlisten in Veranstaltungen
+### Bisherige Berechtigungekonzepte in Stud.IP basieren im ALlgemeinen auf Rollen in Veranstaltungen
+D.h. alle DozentInnen einer Veranstaltung haben identische Rechte in dieser Veranstaltung. Dies ist im Alltag auch sinnvoll, da eine gemeinsame Verantwortung für die Inhalte der Veranstaltung gegeben ist. Tutorenrechte werden explizit verwaltet. Vertretungen sollen (im Sinne des Konzeptes) üblicherweise dieselben Rechte haben wie Lehrende.  
+Um Besitzrechte an Videos trotzdem zu berücksichtigen, wurde bei der Verwaltungen der Veranstaltungsinhalte der Fokus auf das Verwalten von Playlisten gelegt. Auf diese Weise kkönnen Videos z.B. auch von Nicht-Besitzern aus der Veranstaltung 'entfernt' werden, ohne dass diese gelöscht werden (wwas sinnvollerweise nur der/die Besitzer/in können sollte).
 
 
-
+| Kursrolle | darf hochladen | darf aus Playlist entfernen | darf in andere Playlist verschieben | 
+| -------- | -------- | -------- | -------- | 
+| Dozent  | immer | alle V im Kurs | -------- | 
+| Tutor   | immer? | Inhalt | -------- | 
+| Vertretung | immer? | Inhalt | -------- | 
+| Student | wenn Stud.IP Upload aktiviert | eigene? | -------- | 
