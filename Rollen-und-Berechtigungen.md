@@ -1,0 +1,37 @@
+In der Oberfläche werden verschiedene Rollen adressiert.  
+AnwenderInnen müssen verstehen was sich hinter den jeweiligen Rollen verbirgt, wann und wie sie gesetzt werden, welche Implikationden das hat (wer darf was) und ob sie nachträglich geändert werden können. Wie diese Rollen oder Datenfelder in Opencast oder im Doce bezeichnet werden soll nciht tiel dieses Dokumebnt sein.    
+
+# Explizite Rollen
+  
+## In der Oberfläche verwendete Rollenbezeichnungen:
+### Autor/in
+- Mehrfach Zurdnung möglich?
+    - technisch möglich: ja/nein
+    - aus Anwendersicht sinnvoll/erforderlich?
+- wird verwendet:
+   - in Tabellenansicht von Videos im Arbeitsplatz
+   - in Tabellenansicht von Videos in Veranstaltung
+- wird gesetzt:
+   - (automatisch? manuell?) beim Upload eines Videos durch Nutzer*in: hochladender Stud.IP-Nutzer?
+   - beim Aufzeichnen mit OC Studip: ??
+   - bei automatischen Veranstaltungsaufzeichnungen: ??
+   - bei Meetingaufzeichnungen: ??
+- bearbeiten/ändern?
+   - soll nachträglich geändert werden können: ja/nein?
+   - durch wen?
+
+### Besitzer/in
+- Mehrfach Zuordnung möglich?
+    - technisch möglich: ja/nein
+    - aus Anwendersicht sinnvoll/erforderlich?
+- wird verwendet:
+   - in Tabellenansicht von Videos im Arbeitsplatz (Icon mit weiteren Rechteinformationen)
+   - in Tabellenansicht von Videos in Veranstaltung (Icon mit weiteren Rechteinformationen)
+- wird gesetzt:
+   - (automatisch? manuell?) beim Upload eines Videos durch Nutzer*in: hochladender Stud.IP-Nutzer?
+   - beim Aufzeichnen mit OC Studip: ??
+   - bei automatischen Veranstaltungsaufzeichnungen: ??
+   - bei Meetingaufzeichnungen: ??
+- bearbeiten/ändern?
+   - soll nachträglich geändert werden können: ja/nein?
+   - durch wen?
