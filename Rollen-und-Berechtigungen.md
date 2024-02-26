@@ -56,15 +56,16 @@ Möglichkeiten für die Umsetzung wären:
 ### ???
 
 
-# Implizite Rollen und Rechte
+# TODO Implizite Rollen und Rechte
 Fragen: 
 - Gibt es die überhaupt?
-- ergeben sich z.B. aus der Dozentenrolle in einer Veranstaltung irgendwelche Rechte in Bezug auf enthaltene Videos und Playlisten?
+- ergeben sich z.B. aus der Dozentenrolle in einer Veranstaltung irgendwelche Rechte in Bezug auf enthaltene Videos?
+- gibt es noch Aktionen etc. die bei identischen Bearbeitungsrechten an PLaylisten durch alle KursdozentInnen problematisch sind?
 
 
 | Kursrolle | darf hochladen | darf aus Playlist entfernen | darf in andere Playlist verschieben | 
 | -------- | -------- | -------- | -------- | 
-| Dozent  | immer | alle V im Kurs | -------- | 
-| Tutor   | immer? | Inhalt | -------- | 
-| Vertretung | immer? | Inhalt | -------- | 
-| Student | wenn Stud.IP Upload aktiviert | eigene? | -------- | 
+| Dozent  | immer | alle V im Kurs | alle V im Kurs | 
+| Tutor   | immer/wenn freigegeben? | immer/wenn freigegeben? | immer/wenn freigegeben? | 
+| Vertretung | immer? | immer? | immer? | 
+| Student | wenn Stud.IP Upload aktiviert | eigene? | eigene? | 
