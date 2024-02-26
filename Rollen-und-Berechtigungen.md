@@ -18,7 +18,7 @@ Wie diese Rollen oder Datenfelder in Opencast oder im Code bezeichnet, werden so
    - in Tabellenansicht von Videos in Veranstaltung
 - wird gesetzt:
    - (automatisch? manuell?) beim Upload eines Videos durch Nutzer*in: hochladender Stud.IP-Nutzer?
-   - beim Aufzeichnen mit OC Studip: ??
+   - beim Aufzeichnen mit OC Studio: ??
    - bei automatischen Veranstaltungsaufzeichnungen: ??
    - bei Meetingaufzeichnungen: ??
 - bearbeiten/ändern?
@@ -49,3 +49,6 @@ Wie diese Rollen oder Datenfelder in Opencast oder im Code bezeichnet, werden so
 Fragen: 
 - Gibt es die überhaupt?
 - ergeben sich z.B. aus der Dozentenrolle in einer Veranstaltungn irgendwelche Rechte in Bezug auf enthaltene Videos und Playlisten?
+
+
+
