@@ -30,7 +30,7 @@ In der Oberfläche verwendete Rollenbezeichnungen für Videos:
 - Mehrfach Zurdnung möglich?
     - technisch möglich: ja/nein?
     - aus Anwendersicht sinnvoll/erforderlich?
-- wird verwendet:
+- wird verwendet (angezeigt):
    - in Tabellenansicht von Videos im Arbeitsplatz
    - in Tabellenansicht von Videos in Veranstaltung
 - wird gesetzt:
@@ -46,7 +46,7 @@ In der Oberfläche verwendete Rollenbezeichnungen für Videos:
 - Mehrfach Zuordnung möglich?
     - technisch möglich: ja/nein
     - aus Anwendersicht sinnvoll/erforderlich?
-- wird verwendet:
+- wird verwendet (angezeigt):
    - in Tabellenansicht von Videos im Arbeitsplatz (Icon mit weiteren Rechteinformationen)
    - in Tabellenansicht von Videos in Veranstaltung (Icon mit weiteren Rechteinformationen)
 - wird gesetzt:
