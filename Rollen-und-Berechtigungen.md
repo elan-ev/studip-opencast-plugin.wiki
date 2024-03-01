@@ -1,3 +1,4 @@
+_Hinweis: das hier ist ein Aufschlag der Uni Osnabrück mal aufzuschreiben wie es sich verhält bzw. verhalten sollte. Das soll dabei helfen eine gemeinsame und ganzheitliche Vorstellung zu entwickeln, wie sich das Ganze dann in der Praxis und insbesonder im Lehralltag verhält. Außerdem wird so hoffentlich schneller sichtbar, wann und wo sich Bedarfe der Standorte, welche das Plugin einsetzen z.B aufgrund unterschiedlicher Workflows unterscheiden._
 
 # Berechtigungen in Veranstaltungen:
 ### Besitzrechte und explizit vergeben Berechtigungen vs. Veranstaltungsrollen (Dozenten/Tutoren/Studierende):  
