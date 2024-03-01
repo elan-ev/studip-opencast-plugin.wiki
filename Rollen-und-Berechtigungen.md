@@ -26,9 +26,9 @@ Wie diese Rollen oder Datenfelder in Opencast oder im Code bezeichnet, werden so
 
 ## Explizite Rollen - Videos  
 In der Oberfläche verwendete Rollenbezeichnungen für Videos:
-### Autor/in
+### Vortragende/r
 - Mehrfach Zurdnung möglich?
-    - technisch möglich: ja/nein
+    - technisch möglich: ja/nein?
     - aus Anwendersicht sinnvoll/erforderlich?
 - wird verwendet:
    - in Tabellenansicht von Videos im Arbeitsplatz
