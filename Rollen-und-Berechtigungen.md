@@ -26,9 +26,14 @@ Wie diese Rollen oder Datenfelder in Opencast oder im Code bezeichnet, werden so
 ## Explizite Rollen - Videos  
 In der Oberfläche verwendete Rollenbezeichnungen für Videos:
 ### Vortragende/r
-- Mehrfach Zurdnung möglich?
+- Mehrfach Zuordnung möglich?
     - technisch möglich: ja/nein?
     - aus Anwendersicht sinnvoll/erforderlich?
+    - Anforderung:
+        - mehrere sollten möglich sein
+        - sollten (durch Besitzer) editierbar sein
+        - auch Personen ohne Stud.IP Account sollen eingetragen werden können
+        -> Freitext
 - wird verwendet (angezeigt):
    - in Tabellenansicht von Videos im Arbeitsplatz
    - in Tabellenansicht von Videos in Veranstaltung
@@ -38,12 +43,12 @@ In der Oberfläche verwendete Rollenbezeichnungen für Videos:
    - bei automatischen Veranstaltungsaufzeichnungen: ??
    - bei Meetingaufzeichnungen: ??
 - bearbeiten/ändern?
-   - soll nachträglich geändert werden können: ja/nein?
-   - durch wen?
+   - soll nachträglich geändert werden können: ja
+   - durch wen: Besitzer
 
 ### Besitzer/in
 - Mehrfach Zuordnung möglich?
-    - technisch möglich: ja/nein
+    - aktuell: die Person, die die Playliste angelegt hat ist auch Besitzer der Videos
     - aus Anwendersicht sinnvoll/erforderlich?
 - wird verwendet (angezeigt):
    - in Tabellenansicht von Videos im Arbeitsplatz (Icon mit weiteren Rechteinformationen)
@@ -51,11 +56,14 @@ In der Oberfläche verwendete Rollenbezeichnungen für Videos:
 - wird gesetzt:
    - (automatisch? manuell?) beim Upload eines Videos durch Nutzer*in: hochladender Stud.IP-Nutzer?
    - beim Aufzeichnen mit OC Studip: ??
-   - bei automatischen Veranstaltungsaufzeichnungen: ??
+   - bei automatischen Veranstaltungsaufzeichnungen: **es müssen eigentlich alle Lehrenden Besitzer sein, oder es gibt ein Berechtigungsniveau das mit Besitzer identisch ist**
    - bei Meetingaufzeichnungen: ??
 - bearbeiten/ändern?
    - soll nachträglich geändert werden können: ja/nein?
    - durch wen?
+
+Frage?? **Wie unterscheidet sich eigentlich der Besitzer von Personen die einfach durch Weitergabe von Berechtigungen alles können**
+
 
 ## Explizite Rollen - Playlisten
 In der Oberfläche verwendete Rollenbezeichnungen für Playlisten:
