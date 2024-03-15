@@ -10,7 +10,6 @@ Allgemein sollten Änderungen, die sich ausschließlich auf die Darstellung/Einb
 Möglichkeiten für die Umsetzung wären:    
 * a) Der Besitz an Playlisten schließt automatisch alle Lehrenden einer VA ein (explizit mehrere Besitzer, diese werden automatisch vom System verwaltet) ODER  
 * b) Dozenten einer VA in der eine Playlist liegt haben automatusch dieselben Rechte wie der Besitzer, ohne aber selbst Besitzer zu sein (implizite Berechtigung, automatische dynamische Verwaltung durch das System)  
-* c) (weitere Ideen?)
     
 
  
