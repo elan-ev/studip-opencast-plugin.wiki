@@ -1,3 +1,5 @@
+This page is intended to list best practices when developing for this plugin. Feel free to add your own pitfalls as well! 
+
 ## Database
 ### Foreign keys should always be named explicitly
 - Ease up changing them later.
